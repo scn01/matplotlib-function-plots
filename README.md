@@ -1,2 +1,3 @@
 # matplotlib-function-plots
-Visualising cos(x), tanh(x), and log(x) using Python, NumPy, and Matplotlib. Includes clean plots, legends, and a reusable script + notebook.
+The script and notebook generate data points, plot the functions on the same graph, and apply clean labels, legends, and titles.
+
